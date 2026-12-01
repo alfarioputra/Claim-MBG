@@ -19,7 +19,7 @@ function App() {
                 <Route 
                     path='/form' 
                     element={
-                        <ProtectedRoute>
+                        <ProtectedRoute allowedRole="user">
                             <Form />
                         </ProtectedRoute>
                     } 
@@ -27,7 +27,7 @@ function App() {
                 <Route
                     path="/dashboard"
                     element={
-                        <ProtectedRoute>
+                        <ProtectedRoute allowedRole="admin">
                             <Dashboard />
                         </ProtectedRoute>
                     }
