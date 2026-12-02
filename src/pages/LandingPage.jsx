@@ -7,7 +7,7 @@ import Navbar from "../components/layout/Navbar"
 
 export default function LandingPage() {
     return (
-        <main className="min-h-screen bg-[#f1f7ff] text-[#10243d]">
+        <main className="min-h-screen bg-[#f1f7ff] text-[#10243d] overflow-hidden">
             <Navbar />
 
             <Home />
