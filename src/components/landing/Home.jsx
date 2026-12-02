@@ -95,7 +95,7 @@ export default function Home() {
                     <div className="flex items-start gap-4 py-4">
                         <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-[#e8f6ed] text-[#28804a]"><PackageCheck size={18} /></span>
                         <div className="min-w-0 flex-1">
-                            <h3 className="text-sm font-bold text-[#203b54]">Sudah Dikembalikan</h3>
+                            <h3 className="text-sm font-bold text-[#203b54]">Wadah Lengkap</h3>
                             <p className="mt-1 text-xs leading-5 text-[#718397]">Wadah dan tutup sudah dikonfirmasi lengkap.</p>
                         </div>
                         <span className="mt-1 size-2 shrink-0 rounded-full bg-[#42a566]" />
