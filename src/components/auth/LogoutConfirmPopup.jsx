@@ -1,7 +1,21 @@
 import { LogOut } from "lucide-react"
 import { createPortal } from "react-dom"
+import { useEffect } from "react"
+import AOS from 'aos'
+import 'aos/dist/aos.css'
 
 export default function LogoutConfirmPopup({ onCancel, onConfirm, isLoading, error }) {
+
+    useEffect(() => {
+        const initAOS = () => {
+            AOS.init({
+                once: false
+            })
+        }
+
+        initAOS()
+    }, [])
+
     return createPortal(
         <div
             className="fixed inset-0 z-1 grid min-h-dvh place-items-center bg-black/60 px-4 py-6 backdrop-blur-sm"
@@ -11,6 +25,7 @@ export default function LogoutConfirmPopup({ onCancel, onConfirm, isLoading, err
                 aria-modal="true"
                 aria-labelledby="logout-title"
                 className="w-full max-w-sm rounded-xl bg-white p-6 shadow-2xl"
+                data-aos="zoom-in"
             >
                 <h2 id="logout-title" className="text-lg font-bold text-[#173957]">
                     Keluar dari akun?
